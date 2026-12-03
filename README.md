@@ -27,8 +27,10 @@ It runs on your own PC. There's no account, nothing is uploaded, and it works of
 
 ## Install
 
-1. Download the zip from **Releases** (on the right of this page), unzip it, and put
-   `SimLapRecorder.exe` anywhere (the Desktop is fine).
+1. Download the zip from **Releases** (on the right of this page) and unzip it
+   (right-click > **Extract All...**). Put the whole `SimLapRecorder` folder anywhere
+   (Documents is fine) and keep `SimLapRecorder.exe` next to its `_internal` folder.
+   Right-click the .exe > **Send to** > **Desktop (create shortcut)** for a shortcut.
 2. Double-click it. Windows may show **"Windows protected your PC"**. That's
    normal for a new app that isn't signed. Click **More info**, then **Run anyway**.
 3. Leave the window open and drive. Recordings go to

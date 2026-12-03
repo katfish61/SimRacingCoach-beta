@@ -9,17 +9,26 @@ AUTOMOBILISTA 2 ONLY (once): in the game go to Options > System >
 Shared Memory and choose "Project CARS 2". The other sims need no setting.
 
 1. GET THE RECORDER (once)
-   a. Copy "SimLapRecorder.exe" somewhere easy, e.g. your Desktop.
-      It needs nothing else installed.
-   b. The first time you double-click it, Windows may show a blue box
+   a. Unzip the download first (right-click the zip > "Extract All...").
+      Running it from inside the zip won't work.
+   b. Copy the whole "SimLapRecorder" folder somewhere easy, e.g. your
+      Documents. Keep everything inside it together: SimLapRecorder.exe
+      needs the "_internal" folder next to it. It needs nothing else
+      installed.
+   c. For a Desktop shortcut: open the folder, right-click
+      SimLapRecorder.exe > "Show more options" > "Send to" >
+      "Desktop (create shortcut)".
+   d. The first time you double-click it, Windows may show a blue box
       "Windows protected your PC". That's normal for small programs that
       aren't from a big publisher: click "More info", then "Run anyway".
       Windows remembers, so you only do this once.
-   c. If your antivirus warns about it, that's a known false alarm with
-      programs packaged this way (PyInstaller).
+   e. If your antivirus still warns about it, that's a false alarm with
+      programs packaged this way (PyInstaller). Please tell us in Issues
+      which antivirus it was.
 
 2. EACH TIME YOU RACE
-   a. Double-click "SimLapRecorder.exe". A small dark window appears.
+   a. Double-click "SimLapRecorder.exe" (or your shortcut). A small dark
+      window appears.
       Only one copy runs at a time; starting it again brings the window
       to the front.
    b. Start your sim as usual. You can start the recorder before or after
